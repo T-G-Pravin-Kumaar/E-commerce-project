@@ -1,0 +1,145 @@
+/* Product Detail Container */
+.container-fluid {
+    max-width: 1200px;
+    margin-top: 20px;
+  }
+  
+  /* Product Image */
+  #product_image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #product_image img {
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  #product_image img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Product Title */
+  h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  /* Product ID */
+  #product_id {
+    font-size: 1rem;
+    color: #777;
+  }
+  
+  /* Ratings */
+  .rating-outer {
+    position: relative;
+    display: inline-block;
+    font-size: 18px;
+    color: #ccc;
+  }
+  
+  .rating-inner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    color: gold;
+  }
+  
+  /* Product Price */
+  #product_price {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff4b2b;
+  }
+  
+  /* Stock Status */
+  #stock_status {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  /* Quantity Selector */
+  .stockCounter {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .stockCounter .btn {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .stockCounter .btn-danger:hover {
+    background: #c82333;
+  }
+  
+  .stockCounter .btn-primary:hover {
+    background: #0056b3;
+  }
+  
+  .count {
+    width: 60px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    background: #f8f9fa;
+    margin: 0 10px;
+    padding: 5px;
+    border-radius: 5px;
+  }
+  
+  /* Add to Cart Button */
+  #cart_btn {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    font-weight: bold;
+    border-radius: 25px;
+    padding: 10px 20px;
+    transition: background 0.3s ease-in-out, transform 0.2s;
+  }
+  
+  #cart_btn:hover {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+  }
+  
+  /* Description Section */
+  h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #444;
+  }
+  
+  p {
+    font-size: 1.1rem;
+    color: #555;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    #product_image img {
+      height: 300px;
+      width: 100%;
+    }
+  
+    .stockCounter {
+      justify-content: center;
+    }
+  
+    #cart_btn {
+      width: 100%;
+      margin-top: 10px;
+    }
+  }
+  

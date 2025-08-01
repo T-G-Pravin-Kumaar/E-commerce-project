@@ -1,0 +1,91 @@
+.payment-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.payment-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.payment-method {
+    margin-bottom: 20px;
+}
+
+.payment-dropdown {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+
+.payment-message {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.success {
+    background: #28a745;
+    color: white;
+}
+
+.payment-input {
+    text-align: left;
+    margin-top: 15px;
+}
+
+.payment-input label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background: #f8f9fa;
+    color: black;
+}
+
+.payment-input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.payment-input-group .payment-input {
+    flex: 1;
+}
+
+.payment-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.payment-button:hover {
+    background: #e68900;
+}
